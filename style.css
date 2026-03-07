@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    text-align: center;
+}
+
+nav{
+    background-color: #333;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+img{
+    margin: 20px;
+}
+
+button{
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+}
